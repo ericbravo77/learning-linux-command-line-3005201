@@ -11,6 +11,12 @@ ANSWERS=(
     "Outlook not so good."
     "Very doubtful."
     "Ask again later."
+    "The answer will disclose itself soon"
+    "The stars are not aligned yet"
+    "Yes, there is a remote possibility."
+    "Seek later, and you will find it."
+    "The answer you seek has its own timing."
+    "A wise man once said 'Patience is key' "
 )
 
 echo "--- The Magic 8-Ball ---"
