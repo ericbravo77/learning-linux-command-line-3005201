@@ -4,10 +4,10 @@ source ./tools.sh
 
 echo "Welcome to the adder"
 
-NUM1=$(getInteger "Please enter the first number:")
-NUM2=$(getInteger "Enter a second number.")
+NUM1=$(getNumber "Please enter the first number:")
+NUM2=$(getNumber "Enter a second number.")
 
-SUM=$((NUM1 + NUM2))
+SUM=$(echo "scale=4; $NUM1 + $NUM2" | bc -l)
 
 echo "-----------------------------------"
 echo "$NUM1 + $NUM2 = $SUM"
